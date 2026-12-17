@@ -405,8 +405,8 @@ params:
         content: Awarded for the best presentation of a project idea during the EVS Hackathon 2026, an internal event where teams compete to develop innovative solutions in a limited time frame.
       - title: 🛹 Landed a kickflip
         content: On September 10th, 2026, I nailed my first kickflip on a skateboard. It took a few hundred attempts, some scraped knees, and one existential crisis, but the board finally cooperated. Check out my progress [here](/blog/tricks-track/).
-      - title: 🔢 Discovered a new prime number
-        content: Through a bit of GPU time on my machine dedicated to [PrimeGrid](https://www.primegrid.com/)'s GFN-16 project, I have become the proud discoverer of \\[622700670^{65536}+1\\] which joins the hall of fame of the largest known primes. It has 576,342 digits.
+      - title: 🔢 Discovered a new prime
+        content: Through a bit of GPU time on my machine dedicated to [PrimeGrid](https://www.primegrid.com/)'s GFN-16 project, I have become the proud father of \\[622700670^{65536}+1\\] which joins the hall of fame of the largest known primes. It has 576,342 digits.
   
   projects:
     title: "Featured Projects"
