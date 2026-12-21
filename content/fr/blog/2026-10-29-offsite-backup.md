@@ -11,7 +11,7 @@ tags:
 toc: false
 ---
 
-La [règle 3-2-1 ](https://www.backblaze.com/blog/the-3-2-1-backup-strategy/) pour les sauvegardes recommande de conserver au moins une copie des données hors-site. Un service cloud semble la solution idéale, mais présente des inconvénients. Faisons autrement.
+La [règle 3-2-1](https://www.backblaze.com/blog/the-3-2-1-backup-strategy/) pour les sauvegardes recommande de conserver au moins une copie des données hors-site. Un service cloud semble la solution idéale, mais présente des inconvénients. Faisons autrement.
 
 <!--more-->
 
@@ -25,7 +25,7 @@ Sauvegarder ses données dans le cloud semble être une bonne idée à court ter
 Pourquoi ne pas utiliser du matériel dont vous êtes propriétaire pour une sauvegarde distante?
 
 # *We need someone to lean on* 🎶
-Si l'on considère un fournisseur cloud comme un ordinateur qui tourne à distance, alors chaque personne de votre entourage en qui vous avez (très) confiance devient un possible fournisseur cloud. Il leur suffit de connecter votre machine à leur routeur et le tour est joué. C'est aussi simple que ça, n'est-ce pas?
+Si l'on considère un fournisseur cloud comme un ordinateur qui tourne à distance, alors chaque personne de votre entourage en qui vous avez (très) confiance devient un possible fournisseur. Il suffit de connecter votre machine à leur routeur et le tour est joué. C'est aussi simple que ça, non?
 
 Oui et non. Se connecter à une machine distante derrière un routeur dans un réseau public n'est pas trivial. Cela exige une redirection de port sur leur routeur, et il faut s'adapter aux changements d'adresse IP de celui-ci. S'y ajoute ce petit sentiment désagréable d'avoir peut-être ouvert un trou dans un pare-feu.
 
